@@ -78,15 +78,16 @@ FROM (
     FROM "market_data"
 )
 WHERE rn = 1;
+```
 
 ### Exemplo de Query: Top Variações do Dia
 
 
-
+```sql
 SELECT symbol, last, daily_change_percentage
 FROM v_crypto_deduplicated
 ORDER BY daily_change_percentage DESC;
-
+```
 ## 🚀 Como Executar
 1- Configure suas credenciais AWS.
 
